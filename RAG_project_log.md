@@ -35,4 +35,6 @@
 -calculate the lenght of charaters of chunks and compared it with the document which were close enough
     i.e len(chunks) = 1980  and len(FAQ.txt) = 1994
 
+19:13
+-initialized embeddings model using api_key from .env
 
