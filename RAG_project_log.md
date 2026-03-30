@@ -14,7 +14,7 @@
 -send chunks + query to LLM 
 -give the answer
 
-
+# LOGS
 13:11
 -got api key
 -stored api_key in .env, created .gitignore
@@ -37,4 +37,12 @@
 
 19:13
 -initialized embeddings model using api_key from .env
+-output dimensionality has to be same for two models to work
+
+19:40
+-chunks and embeddings were passed to FAISS using FAISS.from_documents() and stored in vector_store_contents
+
+19:48
+-stored the vector_contents locally in "faiss_vector_index" using save_local()
+
 

@@ -1,2 +1,3 @@
 myenv/
 .env
+faiss_vector_index
