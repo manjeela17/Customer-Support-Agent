@@ -2,6 +2,7 @@ streamlit
 langchain
 langchain-google-genai 
 langchain-community 
+langchain_text_splitters
 faiss-cpu 
 pypdf 
 sentence-transformers 
