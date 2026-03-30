@@ -1,0 +1,44 @@
+Q: What is a savings account?
+A: A savings account is a bank account that allows you to deposit money and earn interest on the balance.
+
+Q: What is the minimum balance required?
+A: The minimum balance required is NPR 5000 depending on the account type.
+
+Q: How can I open a bank account?
+A: You can open a bank account by visiting a branch with required documents or applying online.
+
+Q: What documents are required to open an account?
+A: You need a citizenship certificate, passport-sized photos, and a filled application form.
+
+Q: What is the interest rate on a savings account?
+A: The interest rate typically ranges from 3% to 5% annually depending on the bank.
+
+Q: How can I check my account balance?
+A: You can check your balance through mobile banking, internet banking, ATM, or by visiting a branch.
+
+Q: What is an ATM withdrawal limit?
+A: The daily ATM withdrawal limit is usually NPR 25,000 to NPR 50,000 depending on the bank.
+
+Q: How can I reset my mobile banking password?
+A: You can reset it through the mobile banking app or by visiting the bank branch.
+
+Q: What should I do if my ATM card is lost?
+A: You should immediately block your card by contacting the bank and request a replacement.
+
+Q: What is mobile banking?
+A: Mobile banking is a service that allows you to perform banking transactions using a smartphone app.
+
+Q: What is internet banking?
+A: Internet banking allows you to access and manage your bank account online through a web browser.
+
+Q: How can I transfer money to another account?
+A: You can transfer money using mobile banking, internet banking, or by visiting a branch.
+
+Q: What is a fixed deposit account?
+A: A fixed deposit account allows you to deposit money for a fixed period at a higher interest rate.
+
+Q: Can I withdraw money from a fixed deposit anytime?
+A: Early withdrawal is possible but may result in penalties or reduced interest.
+
+Q: What is KYC?
+A: KYC (Know Your Customer) is a process used by banks to verify the identity of their customers.
