@@ -56,6 +56,14 @@
 
 08:53
 -created retriever with as_retriever
+-created prompt template
 
+13:28 
+-made the function to retreive page_contetn of the retrieved document
+-made the chain pipeline
+-the chain worked 
+WOOOHOOOO!!!!
 
+13:40
+-time for some UI 
 

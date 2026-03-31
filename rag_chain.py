@@ -36,6 +36,36 @@ except Exception as e:
     print(f"could not load FAISS: {e}")
 
 
+prompt = ChatPromptTemplate.from_template("""
+You are a Banking Assistant.
+Use the following context to answer the question.
+If the answer is not in the context, say 'I don't have information on that.'.
+
+Context: {context}
+Question: {question}
+Answer:                                                                         
+""")
+
+retriever = vector_db.as_retriever(search_type="similarity", search_kwargs = {"k":3})
+#retriever | format_docs prompt | llm | output_parser
+
+def format_docs(docs):
+    return "\n\n".join(doc.page_content for doc in docs)
+
+rag_chain = (
+    {
+        "context": retriever | format_docs,
+        "question": RunnablePassthrough()
+    }
+    | prompt
+    | llm
+    | StrOutputParser()
+)
+
+print(rag_chain.invoke("What is the current USD to NPR exchange rate?"))
+
+
+
 
 
 
