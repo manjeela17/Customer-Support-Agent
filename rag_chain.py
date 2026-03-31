@@ -24,13 +24,18 @@ llm = ChatGoogleGenerativeAI(model = "gemini-2.5-flash",
                             max_retries=2, )
 
 #loading FAISS into vector_db
-folder_path = "/faiss_vector_index"
-embeddings = GoogleGenerativeAIEmbeddings()
+folder_path = "faiss_vector_index"
+embeddings = GoogleGenerativeAIEmbeddings(model="gemini-embedding-2-preview")
 
+vector_db = None
 try:
     vector_db = FAISS.load_local(folder_path,
                                  embeddings=embeddings,
-                                  allow_dangerous_deserialization=True )#because this is own file
+                                 allow_dangerous_deserialization=True )#because this is own file
 except Exception as e:
     print(f"could not load FAISS: {e}")
+
+
+
+
 

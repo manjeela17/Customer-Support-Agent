@@ -54,6 +54,8 @@
 -succesfully initialized gemini model
 -loaded FAISS folder to vector_db(note: never set allow_dangerous_deserialization=True if .pkl file is downloaded from internet)
 
+08:53
+-created retriever with as_retriever
 
 
 
