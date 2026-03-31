@@ -62,7 +62,7 @@ rag_chain = (
     | StrOutputParser()
 )
 
-print(rag_chain.invoke("What is the current USD to NPR exchange rate?"))
+
 
 
 
