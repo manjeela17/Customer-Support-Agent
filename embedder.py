@@ -14,3 +14,5 @@ if not os.getenv("GEMINI_API_KEY"):
 embeddings = GoogleGenerativeAIEmbeddings(model="gemini-embedding-2-preview")
 vectorstore_contents = FAISS.from_documents(chunks, embeddings)
 
+vectorstore_contents.save_local("faiss_vector_index")
+

@@ -15,6 +15,7 @@
 -give the answer
 
 # LOGS
+
 13:11
 -got api key
 -stored api_key in .env, created .gitignore
@@ -44,5 +45,15 @@
 
 19:48
 -stored the vector_contents locally in "faiss_vector_index" using save_local()
+
+
+2026-03-31 ----- 07:42
+-found out RetreivalQA doesn't exist now in langchain.chains so learning about this new method known as lcel
+-chain = prompt | model | output_parser (general output of this model)
+-tried using gemini-1.5-flash was not available so using gemini-2.5-flash
+-succesfully initialized gemini model
+-loaded FAISS folder to vector_db(note: never set allow_dangerous_deserialization=True if .pkl file is downloaded from internet)
+
+
 
 
